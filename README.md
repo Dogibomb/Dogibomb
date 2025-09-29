@@ -1,5 +1,5 @@
 # 💫 About Me:
-I've worked on Python projects and web stuff (HTML/CSS, a bit of Python backend) + some small personal apps.<br>I want to learn JavaScript, React, and dive deeper into web development.<br>I enjoy playing League of Legends, spend a lot of time gaming
+I've worked on Python projects and web stuff (HTML/CSS, a bit of Python backend) + some small personal apps.<br>I want to learn JavaScript, React, and dive deeper into web development.<br>I enjoy playing League of Legends, spent a lot of time gaming
 
 
 # 💻 Tech Stack:
